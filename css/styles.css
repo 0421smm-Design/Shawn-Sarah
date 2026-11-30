@@ -479,10 +479,10 @@ text-shadow: 3px 3px 3px rgba(0, 0, 0, 1);
 
 #Home_header{
   height: 160px;
-  background-image: url(../img/Shawn_&_Sarah_Home.jpg);
+  background-image: url(../img/Shawn&SarahProposal-87.jpg);
   background-repeat: no-repeat; /* Prevents the image from tiling */
-  background-position: 0px -130px; /* Centers the image */
-  background-size: cover; /* Scales the image to cover the entire container */
+  background-position: -20px -60px; /* Centers the image */
+  background-size: 390px; /* Scales the image to cover the entire container */
 }
 .ShawnSarahhomepage{
   max-width:900px;

@@ -18,6 +18,9 @@
 <link rel="stylesheet" href="https://ka-p.webawesome.com/kit/b9bfcf2dca544e85/webawesome@3.12.0/styles/webawesome.css">
 <script type="module" src="https://ka-p.webawesome.com/kit/b9bfcf2dca544e85/webawesome@3.12.0/webawesome.loader.js"></script>
 <script src="js/jquery-3.5.1.min.js"></script>
+<script>
+  window.SONG_POST_URL = "https://script.google.com/macros/s/AKfycbwJ6UAmw4Rth72Z4tdKOaP7Ci8Zw245EOvgBZ83Za59G-UybXLBb8fakj2v9vQjRM22tw/exec";
+</script>
 </head>
 
 <body>
@@ -192,11 +195,12 @@
 <div class="tag requestbox">
         <h2>REQUEST A SONG</h2>
         <h3> Help Us Sing & Dance The Night Away</h3>
-        <form action="https://formspree.io/f/xeelalpz" method="POST">
+        <form id="song-request-form">
             <input type="text" name="song" placeholder="Song Title" required>
             <input type="text" name="artist" placeholder="Artist" required>
             <input type="text" name="guest" placeholder="Your Name (Optional)">
             <button type="submit">Submit Request</button>
+            <p id="song-request-status" role="status" aria-live="polite"></p>
         </form>
         <h4>Look Here To See Whats On Our Playlist</h4>
 
@@ -254,5 +258,6 @@
   <h6>All Rights Reserved | Designed By Shawn Miller</h6>
 </footer>
 <script src="js/script.js"></script>
+<script src="js/song-request.js"></script>
 </body>
 </html>

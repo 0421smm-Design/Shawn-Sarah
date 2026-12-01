@@ -478,11 +478,12 @@ text-shadow: 3px 3px 3px rgba(0, 0, 0, 1);
 }
 
 #Home_header{
-  height: 160px;
+  height: 100vh;
+  height: 100svh;
   background-image: url(../img/Shawn&SarahProposal-87.jpg);
   background-repeat: no-repeat; /* Prevents the image from tiling */
-  background-position: -20px -60px; /* Centers the image */
-  background-size: 390px; /* Scales the image to cover the entire container */
+  background-position: center;
+  background-size: cover; /* Scales the image to cover the entire container */
 }
 .ShawnSarahhomepage{
   max-width:900px;
@@ -643,6 +644,10 @@ ul#countdown {
   align-items: center;
 }
 
+#song-request-status{
+  text-align: center;
+}
+
 .requestbox form input {
   Border:none;
   background-color: #fff;
@@ -684,7 +689,7 @@ margin: 0px auto;
 
 /*Starts Wedding Party Page*/
 #wedding_header{
-  height: 160px;
+  height: 250px;
   background-image: url(../img/Weddingpartyheader.jpg);
   background-repeat: no-repeat; /* Prevents the image from tiling */
   background-position: 0px -10px; /* Centers the image */
@@ -752,6 +757,15 @@ text-shadow: 3px 3px 3px rgba(0, 0, 0, 1);
   text-align: center;
   padding-bottom: 10px;
 }
+.Bridesmaids h4{
+  font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
+  font-size: 1.3em;
+  text-align: center;
+  padding-bottom: 10px;
+}
 
 .Groomsmen{
   Padding: 10px;
@@ -791,6 +805,14 @@ text-shadow: 3px 3px 3px rgba(0, 0, 0, 1);
   text-align: center;
   padding-bottom: 10px;
 }
+.Groomsmen h4{
+  font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
+  font-size: 1.3em;
+  text-align: center;
+}
 
 .thekids{
   Padding: 10px;
@@ -827,11 +849,20 @@ text-shadow: 3px 3px 3px rgba(0, 0, 0, 1);
   text-align: center;
   padding-bottom: 10px;
 }
+
+.Kids h4{
+  font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
+  font-size: 1.3em;
+  text-align: center;
+}
 /*ends wedding party page*/
 
 /*Starts schedule Page*/
 #schedule_header{
-  height: 160px;
+  height: 250px;
   background-image: url(../img/Schedule.jpg);
   background-repeat: no-repeat; /* Prevents the image from tiling */
   background-position: 0px -45px; /* Centers the image */
@@ -868,7 +899,7 @@ font-family: "Raleway", sans-serif;
 
 /*Starts venue Page*/
 #Venue_header{
-  height: 160px;
+  height: 250px;
   background-image: url(../img/LingrowFarms_Barn.jpg);
   background-repeat: no-repeat; /* Prevents the image from tiling */
   background-position: 0px -15px; /* Centers the image */
@@ -908,7 +939,7 @@ font-family: "Raleway", sans-serif;
 
 /*Starts Registry Page*/
 #registry_header{
-  height: 160px;
+  height: 250px;
   background-image: url(../img/REG_HEAD.jpg);
   background-repeat: no-repeat; /* Prevents the image from tiling */
   background-size: cover; /* Scales the image to cover the entire container */
@@ -978,12 +1009,41 @@ font-family: "Raleway", sans-serif;
 /*Ends Registry Page*/
 
 /*Starts Photos Page*/
+#photo_header #mobile1 h1{
+text-shadow: 3px 3px 3px rgba(0, 0, 0, 1);
+}
+
+#photo_header{
+  height: 250px;
+  background-image: url(../img/Shawn&SarahProposal-69.jpg);
+  background-repeat: no-repeat; /* Prevents the image from tiling */
+  background-position: 0px -40px; /* Centers the image */
+  background-size: cover; /* Scales the image to cover the entire container */
+}
+#Photos_Page h1{
+  font-family: "Vidaloka", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 2.5em;
+  text-align: center;
+  padding: 10px 10px 0px;
+}
+
+#Photos_Page p{
+  font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
+  font-size: 1em;
+  text-align: center;
+  line-height: 1.3em;
+}
 
 /*ends photos page*/
 
 /*Starts RSVP PAGE*/
 #rsvp_header{
-  height: 160px;
+  height: 250px;
   background-image: url(../img/RSVP_HEADER.jpg);
   background-repeat: no-repeat; /* Prevents the image from tiling */
   background-size: cover; /* Scales the image to cover the entire container */
@@ -1187,7 +1247,7 @@ input[type="text"], textarea {
 
 /*Starts FAQ PAGE*/
 #FAQ_header{
-  height: 160px;
+  height: 250px;
   background-image: url(../img/FAQ.jpg);
   background-repeat: no-repeat; /* Prevents the image from tiling */
   background-size: cover; /* Scales the image to cover the entire container */
@@ -1297,7 +1357,7 @@ input[type="text"], textarea {
 
 /*Starts Bentley Page*/
 #bentley_header{
-  height: 160px;
+  height: 250px;
   background-image: url(../img/bentley_header.jpg);
   background-repeat: no-repeat; /* Prevents the image from tiling */
   background-position: 0px 0px; /* Centers the image */
